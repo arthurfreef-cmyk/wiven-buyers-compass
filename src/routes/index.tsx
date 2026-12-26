@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 import salesPage from "@/lib/sales-page.html?raw";
 import { initializeSalesPage } from "@/lib/sales-page";
+import { initializeAdPixels } from "@/lib/ad-pixels";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -19,5 +20,6 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   useEffect(() => initializeSalesPage(), []);
+  useEffect(() => initializeAdPixels(), []);
   return <div dangerouslySetInnerHTML={{ __html: salesPage }} />;
 }

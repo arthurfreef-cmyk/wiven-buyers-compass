@@ -31,3 +31,4 @@ use the editor.
 
 ## Sales page architecture
 - Preserve the supplied standalone sales-page markup and initialization under src/lib, rendered by the TanStack home route, to retain the original layout and Wiven purchase links.
+- Keep advertising SDK initialization in src/lib/ad-pixels.ts behind the shared consent module; do not embed ungated scripts or noscript beacons in sales markup, so regional blocking and privacy opt-outs apply to both providers.
