@@ -1,0 +1,37 @@
+[
+  {
+    "capability": "code",
+    "source": "HTML enviado",
+    "outcome": "Preservar página completa, estilos e funções",
+    "status": "verified",
+    "next_action": "Nenhuma"
+  },
+  {
+    "capability": "assets",
+    "source": "HTML enviado",
+    "outcome": "Preservar imagens embutidas",
+    "status": "verified",
+    "next_action": "Nenhuma"
+  },
+  {
+    "capability": "payments",
+    "source": "HTML enviado",
+    "outcome": "Preservar links Wiven dos dois planos",
+    "status": "verified",
+    "next_action": "Compra real não efetuada; links preservados e conferidos"
+  },
+  {
+    "capability": "legal",
+    "source": "HTML enviado",
+    "outcome": "Preservar documentos e campos ainda não preenchidos",
+    "status": "preserved",
+    "next_action": "Solicitar dados reais antes de divulgação"
+  },
+  {
+    "capability": "verification",
+    "source": "HTML enviado",
+    "outcome": "Conferir página no computador e celular",
+    "status": "verified",
+    "next_action": "Nenhuma"
+  }
+]
